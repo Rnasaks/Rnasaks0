@@ -3,117 +3,195 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#070b0d">
-  <meta name="description" content="RNASAKS — personal cyber portfolio. Exploring cybersecurity, technology and digital systems.">
-  <title>RNASAKS — Cyber Portfolio</title>
+  <meta name="theme-color" content="#070b12">
+  <meta name="description" content="RNASAKS — independent cyber and developer portfolio, tools, projects and community.">
+  <meta property="og:title" content="RNASAKS // Cyber Interface">
+  <meta property="og:description" content="Think beyond limits. Build responsibly.">
+  <meta property="og:type" content="website">
+  <title>RNASAKS // Cyber Interface</title>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <style>
-    :root{--bg:#070b0d;--panel:#0b1214;--panel2:#0e1719;--line:rgba(123,255,190,.14);--green:#8cffbd;--green2:#35e98b;--cyan:#65eaff;--muted:#8ca39a;--white:#e8f4ee;--mono:"DM Mono",monospace;--sans:"Space Grotesk",sans-serif;--max:1160px}
-    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--bg);color:var(--white);font-family:var(--sans);overflow-x:hidden}
-    body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-2;background:radial-gradient(ellipse at 75% 10%,rgba(32,160,112,.13),transparent 34%),radial-gradient(ellipse at 10% 70%,rgba(40,170,190,.08),transparent 34%),linear-gradient(rgba(255,255,255,.018) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.018) 1px,transparent 1px);background-size:auto,auto,48px 48px,48px 48px}
-    body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:5;opacity:.12;background:repeating-linear-gradient(0deg,transparent 0 3px,rgba(0,0,0,.25) 4px)}
-    a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}.mono{font-family:var(--mono)}.eyebrow{font:12px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--green)}.muted{color:var(--muted)}
-    .topbar{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20;background:rgba(7,11,13,.82);backdrop-filter:blur(18px)}
-    .nav-inner{display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:.08em}.brand-mark{width:34px;height:34px;border:1px solid var(--green);display:grid;place-items:center;color:var(--green);font:15px var(--mono);box-shadow:0 0 22px rgba(140,255,189,.12);transform:rotate(45deg)}.brand-mark span{transform:rotate(-45deg)}.brand small{display:block;font:9px var(--mono);color:var(--muted);letter-spacing:.2em;margin-top:2px}
-    nav{display:flex;align-items:center;gap:30px;font:11px var(--mono);color:#b1c4ba}nav a{transition:color .2s}nav a:hover{color:var(--green)}.nav-cta{border:1px solid rgba(140,255,189,.42);padding:11px 15px;color:var(--green)}
-    .menu-btn{display:none;background:none;color:var(--green);border:1px solid var(--line);padding:9px 11px;font:11px var(--mono)}
-    .hero{min-height:700px;display:grid;grid-template-columns:1.12fr .88fr;align-items:center;gap:50px;padding:90px 0 100px;position:relative}.hero-copy{position:relative;z-index:2}.status{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line);padding:9px 13px;background:rgba(10,20,19,.72);font:10px var(--mono);color:#b8d2c4;letter-spacing:.1em}.pulse{width:7px;height:7px;border-radius:50%;background:var(--green2);box-shadow:0 0 12px var(--green2);animation:pulse 1.7s infinite}@keyframes pulse{50%{opacity:.35;box-shadow:0 0 3px var(--green2)}}
-    h1{font-size:clamp(58px,9vw,112px);line-height:.91;letter-spacing:-.075em;margin:30px 0 22px;font-weight:700}.glow{color:var(--green);text-shadow:0 0 35px rgba(140,255,189,.18)}.hero-sub{font-size:clamp(17px,2vw,21px);line-height:1.65;color:#a9bbb1;max-width:560px}.hero-sub strong{color:var(--white);font-weight:500}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:35px}.btn{display:inline-flex;align-items:center;gap:12px;padding:15px 19px;font:11px var(--mono);letter-spacing:.06em;border:1px solid var(--green);transition:.25s}.btn-primary{background:var(--green);color:#06100b}.btn-primary:hover{background:#b2ffd1;box-shadow:0 0 28px rgba(140,255,189,.25);transform:translateY(-2px)}.btn-ghost{color:var(--green);background:rgba(140,255,189,.035)}.btn-ghost:hover{background:rgba(140,255,189,.1);transform:translateY(-2px)}.hero-meta{display:flex;gap:26px;margin-top:55px;color:var(--muted);font:10px var(--mono);letter-spacing:.08em}.hero-meta span:before{content:"↳";color:var(--green);margin-right:8px}
-    .visual{position:relative;min-height:470px;display:grid;place-items:center}.orbital{width:min(390px,80vw);aspect-ratio:1;border:1px solid rgba(140,255,189,.17);border-radius:50%;position:relative;display:grid;place-items:center;box-shadow:inset 0 0 80px rgba(35,190,125,.05),0 0 90px rgba(35,190,125,.06);animation:float 8s ease-in-out infinite}.orbital:before,.orbital:after{content:"";position:absolute;border:1px solid rgba(101,234,255,.2);border-radius:50%;inset:11%;transform:rotateX(68deg) rotate(25deg)}.orbital:after{inset:22%;transform:rotateX(68deg) rotate(-35deg);border-color:rgba(140,255,189,.28)}@keyframes float{50%{transform:translateY(-12px) rotate(2deg)}}.core{width:44%;aspect-ratio:1;display:grid;place-items:center;border:1px solid rgba(140,255,189,.55);background:radial-gradient(circle,rgba(61,255,160,.18),rgba(6,14,12,.95) 68%);box-shadow:0 0 70px rgba(53,233,139,.17),inset 0 0 35px rgba(53,233,139,.14);clip-path:polygon(25% 0,75% 0,100% 25%,100% 75%,75% 100%,25% 100%,0 75%,0 25%)}.core b{font:clamp(27px,4vw,44px) var(--mono);color:var(--green);text-shadow:0 0 25px rgba(140,255,189,.45)}.orbit-tag{position:absolute;font:9px var(--mono);letter-spacing:.12em;color:var(--cyan);background:#081114;padding:7px 9px;border:1px solid rgba(101,234,255,.2)}.tag-a{top:12%;right:2%}.tag-b{bottom:15%;left:0}.tag-c{bottom:3%;right:18%;color:var(--green);border-color:var(--line)}.crosshair{position:absolute;width:12px;height:12px;border:1px solid var(--green);opacity:.7}.crosshair:before,.crosshair:after{content:"";position:absolute;background:var(--green)}.crosshair:before{width:24px;height:1px;left:-7px;top:5px}.crosshair:after{height:24px;width:1px;top:-7px;left:5px}.cross-1{top:10%;left:14%}.cross-2{right:8%;bottom:24%}
-    .section{padding:105px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:42px}.section-head h2{font-size:clamp(34px,5vw,54px);letter-spacing:-.06em;margin:12px 0 0}.section-head p{max-width:390px;color:var(--muted);line-height:1.7;font-size:14px;margin:0}.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:22px}.panel{background:linear-gradient(145deg,rgba(14,25,25,.92),rgba(8,15,17,.92));border:1px solid var(--line);padding:30px;position:relative;overflow:hidden}.panel:before{content:"";position:absolute;width:150px;height:150px;border:1px solid rgba(140,255,189,.08);border-radius:50%;right:-90px;top:-90px;box-shadow:0 0 0 20px rgba(140,255,189,.02),0 0 0 40px rgba(140,255,189,.015)}.panel h3{font-size:22px;margin:13px 0}.panel p{color:var(--muted);line-height:1.8;font-size:14px;margin:0}.terminal{font:12px/2 var(--mono);color:#a8c3b4}.terminal .prompt{color:var(--green)}.terminal .cyan{color:var(--cyan)}.terminal .comment{color:#6d877b}.terminal-line{white-space:normal}
-    .focus-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.focus-card{min-height:205px;padding:25px;border:1px solid var(--line);background:rgba(11,19,20,.72);transition:.25s}.focus-card:hover{transform:translateY(-5px);border-color:rgba(140,255,189,.5);background:rgba(15,29,26,.9)}.card-index{font:10px var(--mono);color:var(--green)}.focus-card h3{font-size:19px;margin:28px 0 10px}.focus-card p{font-size:13px;line-height:1.7;color:var(--muted);margin:0}
-    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.project{border:1px solid var(--line);background:var(--panel);padding:26px;min-height:220px;display:flex;flex-direction:column;justify-content:space-between}.project-top{display:flex;justify-content:space-between;align-items:center}.project-icon{font:20px var(--mono);color:var(--green)}.project-type{font:9px var(--mono);color:var(--cyan);letter-spacing:.12em}.project h3{font-size:22px;margin:25px 0 8px}.project p{color:var(--muted);font-size:13px;line-height:1.7;margin:0}.project-foot{margin-top:28px;font:10px var(--mono);color:#6f897c}
-    .contact-box{display:flex;align-items:center;justify-content:space-between;gap:30px;padding:44px;border:1px solid rgba(140,255,189,.28);background:radial-gradient(ellipse at 90% 10%,rgba(53,233,139,.1),transparent 45%),var(--panel)}.contact-box h2{font-size:clamp(30px,5vw,50px);letter-spacing:-.06em;margin:10px 0}.contact-box p{color:var(--muted);line-height:1.7;max-width:480px;margin:0}.footer{padding:28px 0 36px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;color:#71877c;font:10px var(--mono);letter-spacing:.06em}.footer strong{color:var(--green);font-weight:400}
-    .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
-    @media(max-width:850px){.hero{grid-template-columns:1fr;gap:20px;padding-top:75px}.visual{min-height:390px}.hero-meta{margin-top:38px}.about-grid{grid-template-columns:1fr}.section{padding:80px 0}.section-head{align-items:start;flex-direction:column}.focus-grid{grid-template-columns:repeat(2,1fr)}}
-    @media(max-width:620px){.wrap{width:min(var(--max),calc(100% - 34px))}.topbar{height:68px}nav{display:none;position:absolute;left:0;right:0;top:68px;padding:20px 24px 24px;background:#081012;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:20px}nav.open{display:flex}.menu-btn{display:block}.hero{min-height:auto;padding:72px 0 75px}h1{font-size:clamp(58px,17vw,86px)}.visual{min-height:310px}.orbital{width:270px}.hero-meta{flex-wrap:wrap;gap:12px 20px}.focus-grid,.projects{grid-template-columns:1fr}.focus-card{min-height:175px}.contact-box{padding:28px;align-items:flex-start;flex-direction:column}.footer{flex-direction:column}.panel{padding:24px}}
-    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
-  </style>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script src="/assets/app.js" defer></script>
 </head>
 <body>
+  <div class="noise" aria-hidden="true"></div>
   <header class="topbar">
     <div class="wrap nav-inner">
-      <a class="brand" href="#home" aria-label="RNASAKS home"><span class="brand-mark"><span>R</span></span><span>RNASAKS<small>CYBER PORTFOLIO</small></span></a>
+      <a class="brand" href="#home" aria-label="RNASAKS home">
+        <span class="brand-mark">R</span><span>RNASAKS<small>CYBER INTERFACE / 2.0</small></span>
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navigation">MENU <span>＋</span></button>
       <nav id="navigation" aria-label="Main navigation">
-        <a href="#about">ABOUT</a><a href="#focus">FOCUS</a><a href="#projects">PROJECTS</a><a href="#contact">CONTACT</a>
-        <a class="nav-cta" href="https://github.com/Rnasaks" target="_blank" rel="noreferrer">GITHUB ↗</a>
+        <a href="#about" data-i18n="navAbout">ABOUT</a>
+        <a href="#capabilities" data-i18n="navFocus">CAPABILITIES</a>
+        <a href="#tools" data-i18n="navTools">TOOLS</a>
+        <a href="#projects" data-i18n="navProjects">PROJECTS</a>
+        <a href="#community" data-i18n="navCommunity">COMMUNITY</a>
+        <button class="lang-switch" id="langSwitch" type="button" aria-label="Switch language">বাংলা</button>
       </nav>
-      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navigation">MENU +</button>
     </div>
   </header>
+
   <main id="home">
     <section class="wrap hero">
       <div class="hero-copy">
-        <div class="status"><span class="pulse"></span> DIGITAL IDENTITY / ONLINE</div>
-        <div class="eyebrow" style="margin-top:30px">[ Independent cyber portfolio ]</div>
-        <h1>THINK<br>BEYOND<br><span class="glow">LIMITS.</span></h1>
-        <p class="hero-sub">I am <strong>RNASAKS</strong> — a personal space for exploring cybersecurity, web technology, and the systems shaping our digital world.</p>
+        <div class="status"><span class="pulse"></span><span data-i18n="status">INDEPENDENT DIGITAL IDENTITY / ONLINE</span></div>
+        <p class="eyebrow hero-kicker" data-i18n="kicker">[ CYBERSECURITY • DEVELOPMENT • CURIOSITY ]</p>
+        <h1>THINK<br>BEYOND<br><span class="gradient">LIMITS<span class="dot">.</span></span></h1>
+        <p class="hero-sub" data-i18n="heroText">I’m <strong>RNASAKS</strong> — exploring cybersecurity, web technology, and the systems shaping our digital world. A space to build, experiment, and share useful tools.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#projects">EXPLORE PORTFOLIO <span>↘</span></a>
-          <a class="btn btn-ghost" href="https://github.com/Rnasaks" target="_blank" rel="noreferrer">VIEW GITHUB <span>↗</span></a>
+          <a class="btn btn-primary" href="#tools"><span data-i18n="exploreTools">EXPLORE TOOLS</span><b>↘</b></a>
+          <a class="btn btn-ghost" href="https://github.com/Rnasaks" target="_blank" rel="noopener noreferrer">GITHUB <b>↗</b></a>
         </div>
-        <div class="hero-meta"><span>CURIOUS BY DESIGN</span><span>BUILT FOR THE FUTURE</span></div>
+        <div class="hero-meta"><span>BUILD / TEST / IMPROVE</span><span>RESPONSIBLE BY DESIGN</span></div>
       </div>
-      <div class="visual" aria-label="Abstract cyber-inspired RNASAKS emblem">
-        <span class="crosshair cross-1"></span><span class="crosshair cross-2"></span>
-        <div class="orbital"><div class="core"><b>R/0</b></div><span class="orbit-tag tag-a">SYSTEM // 001</span><span class="orbit-tag tag-b">ACCESS: OPEN</span><span class="orbit-tag tag-c">RNASAKS_NODE</span></div>
+      <div class="hero-visual" aria-label="Abstract RNASAKS digital emblem">
+        <div class="visual-label label-top">NODE // R-020</div>
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
+        <div class="core"><span>R<span class="core-slash">/</span>0</span><small>RNASAKS</small></div>
+        <span class="float-tag tag-a">SYSTEM: READY</span>
+        <span class="float-tag tag-b">SECURE BY DESIGN</span>
+        <span class="visual-cross cross-a">＋</span><span class="visual-cross cross-b">＋</span>
+        <div class="visual-label label-bottom">DIGITAL FRONTIER / 2026</div>
       </div>
     </section>
+
+    <section class="ticker" aria-label="Areas of interest">
+      <div class="ticker-track"><span>CYBERSECURITY</span><i>✳</i><span>WEB ENGINEERING</span><i>✳</i><span>OPEN SOURCE</span><i>✳</i><span>DIGITAL SYSTEMS</span><i>✳</i><span>CYBERSECURITY</span><i>✳</i><span>WEB ENGINEERING</span><i>✳</i><span>OPEN SOURCE</span><i>✳</i><span>DIGITAL SYSTEMS</span><i>✳</i></div>
+    </section>
+
     <section class="section" id="about">
       <div class="wrap">
-        <div class="section-head reveal"><div><div class="eyebrow">01 / THE IDENTITY</div><h2>Behind the handle.</h2></div><p>A digital identity built around curiosity, experimentation, and a constant drive to understand how technology works.</p></div>
+        <div class="section-head reveal"><div><p class="eyebrow">01 / <span data-i18n="identity">THE IDENTITY</span></p><h2 data-i18n="aboutTitle">Behind the handle.</h2></div><p data-i18n="aboutLead">Curiosity is the starting point. Building useful things is the destination.</p></div>
         <div class="about-grid">
-          <article class="panel reveal"><div class="eyebrow">PROFILE / RNASAKS</div><h3>Learn. Build. Understand.</h3><p>This portfolio is the home base for my digital journey. It is designed to grow with real projects, documented learning, and practical work. No invented credentials — just a clear place to show verified progress.</p></article>
-          <article class="panel terminal reveal" aria-label="Decorative terminal panel">
-            <div class="terminal-line"><span class="prompt">rnasaks@portfolio</span>:~$ whoami</div>
-            <div class="terminal-line cyan">RNASAKS</div>
-            <div class="terminal-line"><span class="prompt">rnasaks@portfolio</span>:~$ interests --list</div>
-            <div class="terminal-line">01&nbsp; Cybersecurity fundamentals</div>
-            <div class="terminal-line">02&nbsp; Web technology</div>
-            <div class="terminal-line">03&nbsp; Digital systems</div>
-            <div class="terminal-line"><span class="comment"># Always learning. Always building.</span></div>
-            <div class="terminal-line"><span class="prompt">rnasaks@portfolio</span>:~$ <span class="cyan">_</span></div>
+          <article class="glass-panel reveal">
+            <span class="panel-index">PROFILE / 001</span>
+            <h3 data-i18n="aboutCardTitle">Explore. Create. Improve.</h3>
+            <p data-i18n="aboutText">RNASAKS is a personal technology space focused on cybersecurity concepts, web development, practical utilities, and creative experiments. This site grows through real projects and transparent progress.</p>
+            <div class="tag-list"><span>HTML</span><span>CSS</span><span>JAVASCRIPT</span><span>CYBERSECURITY</span></div>
+          </article>
+          <article class="terminal glass-panel reveal" aria-label="Terminal-style profile panel">
+            <div class="terminal-head"><span></span><span></span><span></span><b>rnasaks@node: ~</b></div>
+            <div class="terminal-body">
+              <p><em>rnasaks@node</em>:~$ whoami</p><strong>RNASAKS / DIGITAL CREATOR</strong>
+              <p><em>rnasaks@node</em>:~$ interests --list</p>
+              <ul><li>Cybersecurity & digital safety</li><li>Web development & UI engineering</li><li>Networks & connected systems</li><li>Open-source experiments</li></ul>
+              <p class="terminal-comment"># Build with curiosity. Use with responsibility.</p>
+              <p><em>rnasaks@node</em>:~$ <span class="cursor">█</span></p>
+            </div>
           </article>
         </div>
       </div>
     </section>
-    <section class="section" id="focus">
+
+    <section class="section section-alt" id="capabilities">
       <div class="wrap">
-        <div class="section-head reveal"><div><div class="eyebrow">02 / AREAS OF INTEREST</div><h2>Explore the stack.</h2></div><p>Topics I am interested in learning and developing through hands-on practice and responsible work.</p></div>
-        <div class="focus-grid">
-          <article class="focus-card reveal"><div class="card-index">[ 01 ] / SECURITY</div><h3>Cybersecurity</h3><p>Security concepts, defensive thinking, digital safety, and understanding common web risks.</p></article>
-          <article class="focus-card reveal"><div class="card-index">[ 02 ] / WEB</div><h3>Web Technology</h3><p>Modern interfaces, responsive design, web standards, and practical development.</p></article>
-          <article class="focus-card reveal"><div class="card-index">[ 03 ] / SYSTEMS</div><h3>Digital Systems</h3><p>Learning how networks, platforms, and connected systems work together.</p></article>
+        <div class="section-head reveal"><div><p class="eyebrow">02 / WHAT I EXPLORE</p><h2 data-i18n="focusTitle">Areas of focus.</h2></div><p data-i18n="focusLead">A growing set of interests across software, security, and the connected world.</p></div>
+        <div class="cap-grid">
+          <article class="cap-card reveal"><span class="cap-num">01</span><div class="cap-icon">⌘</div><h3 data-i18n="cap1Title">Cybersecurity</h3><p data-i18n="cap1Text">Security awareness, defensive concepts, safe testing, and understanding common web risks.</p><span class="cap-foot">DEFEND / UNDERSTAND</span></article>
+          <article class="cap-card reveal"><span class="cap-num">02</span><div class="cap-icon">⌁</div><h3 data-i18n="cap2Title">Web Engineering</h3><p data-i18n="cap2Text">Responsive interfaces, accessible design, JavaScript interactions, and modern web experiences.</p><span class="cap-foot">DESIGN / DEVELOP</span></article>
+          <article class="cap-card reveal"><span class="cap-num">03</span><div class="cap-icon">◉</div><h3 data-i18n="cap3Title">Network Systems</h3><p data-i18n="cap3Text">Learning how DNS, HTTP, IP addressing, and internet infrastructure fit together.</p><span class="cap-foot">OBSERVE / ANALYZE</span></article>
+          <article class="cap-card reveal"><span class="cap-num">04</span><div class="cap-icon">⟡</div><h3 data-i18n="cap4Title">Automation</h3><p data-i18n="cap4Text">Small scripts and workflow helpers that make everyday technical tasks easier.</p><span class="cap-foot">SIMPLIFY / BUILD</span></article>
         </div>
       </div>
     </section>
-    <section class="section" id="projects">
+
+    <section class="section" id="tools">
       <div class="wrap">
-        <div class="section-head reveal"><div><div class="eyebrow">03 / SELECTED WORK</div><h2>Projects & progress.</h2></div><p>A clean space for verified builds, experiments, write-ups, and milestones. More work will appear here as it is completed.</p></div>
-        <div class="projects">
-          <article class="project reveal"><div><div class="project-top"><span class="project-icon">⌘</span><span class="project-type">WEB / PORTFOLIO</span></div><h3>RNASAKS Cyber Portfolio</h3><p>A responsive personal portfolio with a terminal-inspired interface and cyber visual language.</p></div><div class="project-foot">STATUS: CURRENT BUILD&nbsp; /&nbsp; 2026</div></article>
-          <article class="project reveal"><div><div class="project-top"><span class="project-icon">◇</span><span class="project-type">MORE / IN DEVELOPMENT</span></div><h3>Next project goes here</h3><p>This card is reserved for a real project. Add its purpose, technologies, screenshots, and source link when ready.</p></div><div class="project-foot">STATUS: OPEN SLOT&nbsp; /&nbsp; DOCUMENT REAL WORK</div></article>
+        <div class="section-head reveal"><div><p class="eyebrow">03 / INTERACTIVE UTILITIES</p><h2 data-i18n="toolsTitle">The tool vault.</h2></div><p data-i18n="toolsLead">Small browser-based utilities. Inputs stay in your browser unless a tool clearly says it uses a public lookup service.</p></div>
+        <div class="tool-layout">
+          <aside class="tool-sidebar glass-panel reveal">
+            <span class="panel-index">TOOL DIRECTORY</span>
+            <button class="tool-tab active" data-tool="ip" type="button"><span>01</span> IP INFO</button>
+            <button class="tool-tab" data-tool="dns" type="button"><span>02</span> DNS LOOKUP</button>
+            <button class="tool-tab" data-tool="url" type="button"><span>03</span> URL PARSER</button>
+            <button class="tool-tab" data-tool="hash" type="button"><span>04</span> HASH GENERATOR</button>
+            <button class="tool-tab" data-tool="json" type="button"><span>05</span> JSON FORMATTER</button>
+            <button class="tool-tab" data-tool="regex" type="button"><span>06</span> REGEX TESTER</button>
+            <button class="tool-tab" data-tool="password" type="button"><span>07</span> PASSWORD CHECK</button>
+            <p class="sidebar-note">LOCAL-FIRST UTILITIES / SAFE MODE</p>
+          </aside>
+
+          <div class="tool-workspace glass-panel reveal">
+            <div class="workspace-head"><div><span class="live-dot"></span><span id="toolCategory">NETWORK UTILITY / 01</span></div><span class="workspace-state">READY</span></div>
+            <section class="tool-pane active" id="tool-ip">
+              <h3 data-i18n="ipTitle">Public IP information</h3><p data-i18n="ipDesc">Fetch basic public network information from a public IP lookup endpoint.</p>
+              <button class="btn btn-primary" id="ipRun" type="button" data-i18n="lookupIp">LOOK UP MY IP ↗</button>
+              <pre class="output" id="ipOutput" aria-live="polite">Awaiting request…</pre>
+              <small class="tool-disclaimer">Uses ipwho.is. Your public IP is sent to that service for the lookup.</small>
+            </section>
+            <section class="tool-pane" id="tool-dns">
+              <h3 data-i18n="dnsTitle">DNS record lookup</h3><p data-i18n="dnsDesc">Query public DNS-over-HTTPS for a domain's A, AAAA, MX, or TXT records.</p>
+              <label for="dnsDomain">DOMAIN</label><input id="dnsDomain" class="field" placeholder="example.com" autocomplete="off">
+              <div class="button-row"><select id="dnsType" class="field select"><option>A</option><option>AAAA</option><option>MX</option><option>TXT</option><option>NS</option><option>CNAME</option></select><button class="btn btn-primary" id="dnsRun" type="button">QUERY DNS ↗</button></div>
+              <pre class="output" id="dnsOutput" aria-live="polite">Awaiting domain…</pre><small class="tool-disclaimer">Public DNS query via Cloudflare DNS-over-HTTPS.</small>
+            </section>
+            <section class="tool-pane" id="tool-url">
+              <h3 data-i18n="urlTitle">URL inspector</h3><p data-i18n="urlDesc">Break a URL into its components locally in this browser.</p>
+              <label for="urlInput">URL</label><input id="urlInput" class="field" placeholder="https://example.com/path?mode=1">
+              <button class="btn btn-primary" id="urlRun" type="button">PARSE URL ↗</button><pre class="output" id="urlOutput" aria-live="polite">Enter a URL to inspect…</pre>
+            </section>
+            <section class="tool-pane" id="tool-hash">
+              <h3 data-i18n="hashTitle">SHA hash generator</h3><p data-i18n="hashDesc">Generate SHA-256 or SHA-512 digests locally using the Web Crypto API.</p>
+              <label for="hashInput">TEXT INPUT</label><textarea id="hashInput" class="field textarea" placeholder="Enter text to hash…"></textarea>
+              <div class="button-row"><select id="hashType" class="field select"><option>SHA-256</option><option>SHA-512</option></select><button class="btn btn-primary" id="hashRun" type="button">GENERATE HASH ↗</button></div>
+              <pre class="output" id="hashOutput" aria-live="polite">Digest appears here…</pre>
+            </section>
+            <section class="tool-pane" id="tool-json">
+              <h3 data-i18n="jsonTitle">JSON formatter</h3><p data-i18n="jsonDesc">Validate and pretty-print JSON locally. Your input is not uploaded.</p>
+              <label for="jsonInput">JSON INPUT</label><textarea id="jsonInput" class="field textarea tall" placeholder='{"project":"RNASAKS","version":"2.0"}'></textarea>
+              <button class="btn btn-primary" id="jsonRun" type="button">FORMAT JSON ↗</button><pre class="output" id="jsonOutput" aria-live="polite">Formatted output appears here…</pre>
+            </section>
+            <section class="tool-pane" id="tool-regex">
+              <h3 data-i18n="regexTitle">Regular expression tester</h3><p data-i18n="regexDesc">Test a pattern against sample text in your browser.</p>
+              <label for="regexPattern">PATTERN (WITHOUT SLASHES)</label><input id="regexPattern" class="field" placeholder="\\b[A-Z]+\\b">
+              <label for="regexFlags">FLAGS</label><input id="regexFlags" class="field" value="gi" maxlength="6">
+              <label for="regexText">TEST TEXT</label><textarea id="regexText" class="field textarea" placeholder="Paste sample text…"></textarea>
+              <button class="btn btn-primary" id="regexRun" type="button">TEST PATTERN ↗</button><pre class="output" id="regexOutput" aria-live="polite">Matches appear here…</pre>
+            </section>
+            <section class="tool-pane" id="tool-password">
+              <h3 data-i18n="passwordTitle">Password strength meter</h3><p data-i18n="passwordDesc">Estimate password strength locally. The entered value is never sent anywhere.</p>
+              <label for="passwordInput">PASSWORD</label><input id="passwordInput" class="field" type="password" autocomplete="new-password" placeholder="Type a sample password">
+              <div class="meter"><span id="passwordMeter"></span></div><div class="meter-caption" id="passwordCaption">Waiting for input</div>
+              <ul class="check-list" id="passwordChecks"><li>Length: 12+ characters</li><li>Mixed letter case</li><li>Numbers and symbols</li><li>Avoid common patterns</li></ul>
+              <button class="btn btn-ghost" id="togglePassword" type="button">SHOW / HIDE</button>
+            </section>
+          </div>
+        </div>
+        <p class="safety-note"><strong>RESPONSIBLE USE:</strong> These utilities are intended for personal learning and systems you own or have permission to assess. No port scanning, exploitation, credential collection, or intrusive testing is provided.</p>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="projects">
+      <div class="wrap">
+        <div class="section-head reveal"><div><p class="eyebrow">04 / SELECTED WORK</p><h2 data-i18n="projectsTitle">Projects & experiments.</h2></div><p data-i18n="projectsLead">A growing collection of builds, experiments, and useful digital ideas.</p></div>
+        <div class="project-grid">
+          <a class="project-card reveal" href="https://github.com/Rnasaks/Rnasaks0" target="_blank" rel="noopener noreferrer"><div class="project-top"><span class="project-icon">◈</span><span>WEB / 001 ↗</span></div><h3>RNASAKS 2.0</h3><p>Futuristic personal cyber interface with bilingual content and browser utilities.</p><div class="project-bottom"><span>HTML</span><span>CSS</span><span>JAVASCRIPT</span></div></a>
+          <a class="project-card reveal" href="https://github.com/Rnasaks" target="_blank" rel="noopener noreferrer"><div class="project-top"><span class="project-icon">⌘</span><span>OPEN SOURCE ↗</span></div><h3>More builds incoming</h3><p>Explore the GitHub profile for current repositories and verified project updates.</p><div class="project-bottom"><span>GITHUB</span><span>EXPERIMENTS</span></div></a>
         </div>
       </div>
     </section>
-    <section class="section" id="contact">
+
+    <section class="section" id="community">
       <div class="wrap">
-        <div class="contact-box reveal"><div><div class="eyebrow">04 / CONNECT</div><h2>Let's build what's next.</h2><p>For collaboration, project discussions, or to follow future work, find me on GitHub.</p></div><a class="btn btn-primary" href="https://github.com/Rnasaks" target="_blank" rel="noreferrer">OPEN GITHUB PROFILE ↗</a></div>
+        <div class="section-head reveal"><div><p class="eyebrow">05 / CONNECT</p><h2 data-i18n="communityTitle">Join the network.</h2></div><p data-i18n="communityLead">Follow project updates, connect, and stay in the loop.</p></div>
+        <div class="community-grid">
+          <a class="community-card telegram-card reveal" href="https://t.me/Rnasaks0" target="_blank" rel="noopener noreferrer"><span class="community-symbol">＠</span><div><small>PERSONAL TELEGRAM</small><h3>@Rnasaks0</h3><p data-i18n="telegramProfile">Connect with RNASAKS on Telegram.</p></div><b>↗</b></a>
+          <a class="community-card reveal" href="https://t.me/bdhackers0" target="_blank" rel="noopener noreferrer"><span class="community-symbol">◉</span><div><small>TELEGRAM CHANNEL</small><h3>BD Hackers</h3><p data-i18n="telegramChannel">Community updates and technology posts.</p></div><b>↗</b></a>
+          <a class="community-card reveal" href="https://github.com/Rnasaks" target="_blank" rel="noopener noreferrer"><span class="community-symbol">⌘</span><div><small>CODE REPOSITORIES</small><h3>GitHub / Rnasaks</h3><p data-i18n="githubText">Explore source code and project activity.</p></div><b>↗</b></a>
+        </div>
       </div>
+    </section>
+
+    <section class="wrap contact-section" id="contact">
+      <div class="contact-box reveal"><div><p class="eyebrow">06 / CONTACT</p><h2 data-i18n="contactTitle">Have an idea?</h2><p data-i18n="contactText">For collaborations, project discussions, or just to connect — reach out through Telegram or GitHub.</p></div><div class="contact-actions"><a class="btn btn-primary" href="https://t.me/Rnasaks0">MESSAGE ON TELEGRAM ↗</a><a class="btn btn-ghost" href="https://github.com/Rnasaks">GITHUB PROFILE ↗</a></div></div>
     </section>
   </main>
-  <footer class="wrap footer"><span>© <span id="year"></span> <strong>RNASAKS</strong> — ALL SYSTEMS NOMINAL</span><span>DESIGNED IN THE DIGITAL FRONTIER&nbsp; /&nbsp; <a href="#home">BACK TO TOP ↑</a></span></footer>
-  <script>
-    const menuBtn=document.getElementById('menuBtn');
-    const navigation=document.getElementById('navigation');
-    menuBtn.addEventListener('click',()=>{const open=navigation.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));menuBtn.textContent=open?'CLOSE −':'MENU +'});
-    navigation.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{navigation.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');menuBtn.textContent='MENU +'}));
-    document.getElementById('year').textContent=new Date().getFullYear();
-    const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});
-    document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
-  </script>
+
+  <footer class="footer"><div class="wrap footer-inner"><a class="brand footer-brand" href="#home"><span class="brand-mark">R</span><span>RNASAKS<small>THINK BEYOND LIMITS</small></span></a><p>© <span id="year"></span> RNASAKS. <span data-i18n="footerText">Built with curiosity and responsibility.</span></p><a href="#home">BACK TO TOP ↑</a></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>
